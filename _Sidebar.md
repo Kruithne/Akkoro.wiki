@@ -1,2 +1,2 @@
 **Tutorials**
-- [[Script Basics||Tutorial: Script Basics]]
+- [[Script Basics||Tutorial:-Script-Basics]]
