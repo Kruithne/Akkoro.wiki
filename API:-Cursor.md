@@ -6,6 +6,9 @@
 | [SetCursorPosition](#setcursorposition) | Set the current position of the cursor. |
 | [MoveCursor](#movecursor) | Guide the cursor gracefully to a position. |
 | [StopMovingCursor](#stopmovingcursor) | Stops any movement caused by `MoveCursor` |
+| [Click](#click) | Perform a left, right or middle mouse click with an optional delay. |
+| [MouseDown](#mousedown) | Hold down a mouse button. |
+| [MouseUp](#mouseup) | Release a mouse button. |
 
 ***
 
@@ -75,6 +78,7 @@ Guide the cursor gracefully to a position.
 It's important to note that this function is non-blocking. If you wish to wait for it to finish, you should make use of the `callback` parameter. To stop the cursor moving prematurely, you can cancel any cursor movement by calling `StopMovingCursor()`.
 
 ***
+
 ### StopMovingCursor
 
 Stop any active movement of the mouse cursor caused by `MoveCursor`.
@@ -82,6 +86,49 @@ Stop any active movement of the mouse cursor caused by `MoveCursor`.
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
 | | | This function does not take any parameters. |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| | `nil` | This function does not return anything. |
+
+***
+
+### Click
+
+Perform a left, right or middle mouse click with an optional delay.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| type | `number` | Mouse.LEFT, Mouse.RIGHT or Mouse.MIDDLE |
+| delay | `delay` | *Optional* Delay in milliseconds between the press and release. |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| | `nil` | This function does not return anything. |
+
+***
+
+### MouseDown
+
+Hold down a mouse button.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| type | `number` | Mouse.LEFT, Mouse.RIGHT or Mouse.MIDDLE |
+
+| Return | Type | Description |
+| ------ | ---- | ----------- |
+| | `nil` | This function does not return anything. |
+
+***
+
+### MouseUp
+
+Release a mouse button.
+
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| type | `number` | Mouse.LEFT, Mouse.RIGHT or Mouse.MIDDLE |
 
 | Return | Type | Description |
 | ------ | ---- | ----------- |
