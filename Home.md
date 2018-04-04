@@ -6,7 +6,7 @@ It's inspired by automation tools such as AutoHotKey, which often have complicat
 ## How do I create a script?
 Simply create a new file somewhere with the `.lua` extension. In Akkoro, select the yellow page icon in the top-left and open your script. That's it!
 
-Check out the tutorials, examples or API reference on the sidebar to get started with Akkoro scripting.
+The API for Akkoro, along with various examples, can be found on the sidebar over [on the wiki](https://github.com/Kruithne/Akkoro/wiki)!
 
 ## Script Environment
 All scripts are written in Lua (5.2) and should use the `.lua` extension. We won't cover basic understanding of the Lua scripting language itself here as there are plenty of resources that do a better job; the focus of this tutorial is to cover how Akkoro scripts work.
