@@ -1,12 +1,12 @@
 ## Overview
 
-| Function | Description | Details |
-| -------- | ----------- | ------- |
-| Status(`string` text) | Set the status of the script. | [Status](#status) |
-| SetScriptName(`string` name) | Set the name of the script. | [SetScriptName](#setscriptname) |
-| Stop() | Terminate the script. | [Stop](#stop) |
-| Sleep(`number` delay) | Put the script thread to sleep. | [Sleep](#sleep) |
-| CopyToClipboard(`string` text) | Copy a string of text to the clipboard. | [CopyToClipboard](#copytoclipboard) |
+| Function | Description |
+| -------- | ----------- |
+| [Status](#status) | Set the status of the script. |
+| [SetScriptName](#setscriptname) | Set the name of the script. |
+| [Stop](#stop) | Terminate the script. |
+| [Sleep](#sleep) | Suspend the script thread for a period of time. |
+| [CopyToClipboard](#copytoclipboard) | Copy a string of text to the clipboard. |
 
 ### Status
 Set the status of the script.
