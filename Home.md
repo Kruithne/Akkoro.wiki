@@ -41,5 +41,9 @@ The following base Lua globals are available in a script environment:
 
 In addition to the generic Lua API above, Akkoro also provides its own API and constants, which is where most of the functionality from your scripts will come from. A full API reference can be found on the sidebar.
 
-## There's a missing feature..
-Create an issue explaining the feature you're like to see! I'm always open to suggestions, providing it remains within the scope of the project.
+## Feedback? Bugs?
+Feedback of any kind is welcome, simply open an issue on the repository and providing it's within the scope of the project I'll do my best! If you're more of a hands-on person, feel free to fork the project and create a pull-request upstream.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kruithne/Akkoro/master/screenshot.png">
+</p>
