@@ -123,4 +123,4 @@ HookKey(Key.SPACE, function()
 end);
 ```
 
-A list of all constants that can be used with `HookKey` can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference) under the **Name** column.
+A list of all constants that can be used with `HookKey` can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference) under the **Key** column.
