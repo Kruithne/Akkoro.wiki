@@ -1,4 +1,4 @@
-**Documentation**
-- [Basics](https://github.com/Kruithne/Akkoro/wiki/Script-Basics)
-- [Cursor](https://github.com/Kruithne/Akkoro/wiki/Cursor)
-- [Keyboard](https://github.com/Kruithne/Akkoro/Wiki/Keyboard)
+**API**
+- [Generic](https://github.com/Kruithne/Akkoro/wiki/API:-Generic)
+- [Cursor](https://github.com/Kruithne/Akkoro/wiki/API:-Cursor)
+- [Keyboard](https://github.com/Kruithne/Akkoro/Wiki/API:-Keyboard)
