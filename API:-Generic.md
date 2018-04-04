@@ -37,6 +37,8 @@ The above script, when started, will increment the `count` variable every 1 seco
 
 ### SetScriptName
 
+By default a script will be displayed using the filename without the extension. For example,  a script called `HelloWorld.lua`, will have the title will be `HelloWorld`. Using `SetScriptName` we can change the default title for our script.
+
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
 | name | `string` | The title of the script to display on the script bar. |
@@ -45,15 +47,11 @@ The above script, when started, will increment the `count` variable every 1 seco
 | ------ | ---- | ----------- |
 | | `nil` | This function does not return anything. |
 
-By default a script will be displayed using the filename without the extension. For example, if I load a script called `HelloWorld.lua`, then the title will be `HelloWorld`. While not as important as a status, a script can also set its own title using `SetScriptTitle()`.
-
-```Lua
-SetScriptTitle("UI Automation Test");
-```
-
 ***
 
 ### Sleep
+
+Every script is executed in its own thread. We can suspend the thread for a script by calling `Sleep` with a delay in milliseconds.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -63,12 +61,14 @@ SetScriptTitle("UI Automation Test");
 | ------ | ---- | ----------- |
 | | `nil` | This function does not return anything. |
 
-As mentioned above, every script is executed in its own thread. It is possible to put this thread to sleep by simply calling `Sleep()` with a delay in milliseconds.
+The following example will increment a counter displayed in the script status with a 1 minute sleep between each iteration.
 
 ```Lua
-if bedTime then
-	Status("Sleeping for 1 minute!");
-	Sleep(1000 * 60);
+local count = 1;
+while true do
+    Status("Count: " .. count);
+    count = count + 1;
+    Sleep(1000 * 60);
 end
 ```
 
@@ -77,6 +77,8 @@ While this is functional, it's not practical since it will suspend the entire th
 ***
 
 ### Stop
+
+Terminate the current script.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -98,6 +100,8 @@ Once started, a script will remain **active** until something stops it. There ar
 ***
 
 ### CopyToClipboard
+
+Copy a string of text onto the clipboard.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
