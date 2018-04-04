@@ -51,6 +51,18 @@ By default a script will be displayed using the filename without the extension. 
 SetScriptTitle("UI Automation Test");
 ```
 
+## Sleeping
+As mentioned above, every script is executed in its own thread. It is possible to put this thread to sleep by simply calling `Sleep()` with a delay in milliseconds.
+
+```Lua
+if bedTime then
+	Status("Sleeping for 1 minute!");
+	Sleep(1000 * 60);
+end
+```
+
+While this is functional, it's not practical since it will suspend the entire thread for the script. Unless absolutely required, it is better to use the Timer API provided by Akkoro.
+
 ## Aborting a Script
 Once started, a script will remain **active** until something stops it. There are a number of things that can cause a script to stop executing.
 
