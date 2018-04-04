@@ -1,2 +1,2 @@
 **Tutorials**
-- [[Script Basics||Tutorial:-Script-Basics]]
+- [Script Basics](https://github.com/Kruithne/Akkoro/wiki/Tutorial:-Script-Basics)
