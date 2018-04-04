@@ -8,6 +8,8 @@
 | [Sleep](#sleep) | Suspend the script thread for a period of time. |
 | [CopyToClipboard](#copytoclipboard) | Copy a string of text to the clipboard. |
 
+***
+
 ### Status
 Set the status of the script.
 
@@ -31,6 +33,8 @@ end);
 
 The above script, when started, will increment the `count` variable every 1 seconds (1000ms) and display the updated count as the status to the script.
 
+***
+
 ### SetScriptName
 
 | Parameter | Type | Description |
@@ -46,6 +50,8 @@ By default a script will be displayed using the filename without the extension. 
 ```Lua
 SetScriptTitle("UI Automation Test");
 ```
+
+***
 
 ### Sleep
 
@@ -68,6 +74,8 @@ end
 
 While this is functional, it's not practical since it will suspend the entire thread for the script. Unless absolutely required, it is better to use the Timer API provided by Akkoro.
 
+***
+
 ### Stop
 
 | Parameter | Type | Description |
@@ -86,6 +94,8 @@ Once started, a script will remain **active** until something stops it. There ar
 - The script calls `Stop()`.
 - The user hits F1 twice in rapid succession, terminating all scripts.
 - Akkoro is closed.
+
+***
 
 ### CopyToClipboard
 
