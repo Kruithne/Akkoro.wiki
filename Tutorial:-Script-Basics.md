@@ -58,4 +58,5 @@ Once started, a script will remain **active** until something stops it. There ar
 - The script triggers an assertion error using `assert`.
 - The user clicks the **stop** or **close script** button for the script.
 - The script calls `Stop()`.
+- The user hits F1 twice in rapid succession, terminating all scripts.
 - Akkoro is closed.
