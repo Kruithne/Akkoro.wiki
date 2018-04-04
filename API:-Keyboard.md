@@ -12,7 +12,7 @@
 
 ### KeyDown/KeyUp
 
-Signals for the provided keys to be pressed or released. Keys must be provided using their names, which can be found in the Keys Reference under the **Key** column.
+Signals for the provided keys to be pressed or released. Keys must be provided using their names, which can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference) under the **Key** column.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -48,7 +48,7 @@ Being able to send key **press** and **release** events is useful to have, but i
 
 ### TypeKeys
 
-Processes a string of space/comma delimited key literals, defined at the bottom of this document, pressing and releasing them in order. Keys must be provided using their names, which can be found in the Keys Reference under the **Key** column.
+Processes a string of space/comma delimited key literals, defined at the bottom of this document, pressing and releasing them in order. Keys must be provided using their names, which can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference) under the **Key** column.
 
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
@@ -92,7 +92,7 @@ TypeString("Hello, world.");
 -- Output: Hello, world.
 ```
 
-A list of all keys supported by this function can be found in the Keys Reference, under the **Literal** column.
+A list of all keys supported by this function can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference), under the **Literal** column.
 
 ***
 
@@ -123,4 +123,4 @@ HookKey(Key.SPACE, function()
 end);
 ```
 
-A list of all constants that can be used with `HookKey` can be found in the Key Reference under the **Name** column.
+A list of all constants that can be used with `HookKey` can be found in the [Keys Reference](https://github.com/Kruithne/Akkoro/wiki/API:-Key-Reference) under the **Name** column.
